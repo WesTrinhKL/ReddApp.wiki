@@ -30,7 +30,7 @@
 * add relationship to user (many to many)
 
 ## user feed (home page)
-####tabs
+#### tabs
  1) display posts for people you follow
  2) all posts
 
