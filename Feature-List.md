@@ -8,18 +8,29 @@ general sign up authentication (i.e. username unique)
 ## edit profile
 
 ## view user profile
-display general info
-tab for posts that user made
-user can edit their post here
+-display general info
+-tab for posts that user made
+-user can edit their post here
 
-## CRUD post
+## CRUD post (user can...)
+### create post
+### read post
+### delete post
 
 ## comments (for posts)
+create comment
+read comment
+delete comment
 
 ## likes (for posts)
+create like on post
+unlike on post (delete)
 
 ## follow a user
+add relationship to user (many to many)
 
 ## user feed (home page)
-display posts for people you follow
+### tabs
+1) display posts for people you follow
+2) all posts
 
