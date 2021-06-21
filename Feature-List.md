@@ -1,36 +1,36 @@
 # Features MVP
 
 ## sign up
-general sign up authentication (i.e. username unique)
+* general sign up authentication (i.e. username unique)
 
 ## login / User Authentication 
 
 ## edit profile
 
 ## view user profile
--display general info
--tab for posts that user made
--user can edit their post here
+* display general info
+* tab for posts that user made
+* user can edit their post here
 
 ## CRUD post (user can...)
-### create post
-### read post
-### delete post
+* create post
+* read post
+* delete post
 
 ## comments (for posts)
-create comment
-read comment
-delete comment
+* create comment
+* read comment
+* delete comment
 
 ## likes (for posts)
-create like on post
-unlike on post (delete)
+* create like on post
+* unlike on post (delete)
 
 ## follow a user
-add relationship to user (many to many)
+* add relationship to user (many to many)
 
 ## user feed (home page)
-### tabs
-1) display posts for people you follow
-2) all posts
+* tabs
+* * 1) display posts for people you follow
+* * 2) all posts
 
