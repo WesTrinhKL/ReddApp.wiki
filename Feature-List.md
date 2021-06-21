@@ -8,7 +8,7 @@
 ## edit profile
 
 ## view user profile
-* display general info
+* display general info (social links, github, etc.)
 * tab for posts that user made
 * user can edit their post here
 
