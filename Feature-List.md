@@ -37,6 +37,6 @@
 
 ## user feed (home page)
 #### tabs
- 1) display posts for people you follow
- 2) all posts
+ 1) display posts for people you follow (people you follow)
+ 2) all posts (main global feed)
 
