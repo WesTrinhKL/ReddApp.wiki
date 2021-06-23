@@ -5,6 +5,12 @@
 
 ## login / User Authentication 
 
+## Demo User
+* 
+
+## Authorization
+* what the user are allowed to do
+
 ## edit profile
 
 ## view user profile
