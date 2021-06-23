@@ -1,10 +1,10 @@
 # `DATABASE SCHEMA`
-## Template
+***
+## Users 
 
 | Column | Datatype | Details |
 | --- | ----------- | --------|
-| Header | Title |  Title |
-| Paragraph | Text |  Title |
-
-
-***
+| id | integer |  not null, PK|
+| username | string |  not null|
+| created_at| datetime| not null|
+| updated-at| datetime| not null|
