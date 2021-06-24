@@ -31,8 +31,8 @@
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
-*`userId `references `Users` table
-*`postId`references `Posts` table
+* `userId `references `Users` table
+* `postId`references `Posts` table
 
 ***
 ## Comment
@@ -45,15 +45,18 @@
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
 
-*`userId `references `Users` table
-*`postId`references `Posts` table
+* `userId `references `Users` table
+* `postId`references `Posts` table
 
 ***
 ## Follow
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-| following (belongs to) | integer |  not null, FK|
-| follower | integer |  not null, FK|
+| followingUserID (belongs to) | integer |  not null, FK|
+| followerUserID | integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
+
+* `followingUserID `references `Users` table
+* `followerUserID ` references `Users` table
