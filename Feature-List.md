@@ -9,7 +9,7 @@
 * login using username and password through authentication service
 
 ## Authorization
-* features that are only available once the user logs in:
+* ### features that are only available once the user logs in:
   * edit profile
   * make/update/delete post
   * like a post
