@@ -33,7 +33,7 @@
 * unlike on post (delete)
 
 ## follow a user
-* add relationship to user (many to many)
+* add relationship to user maybe through joins table (many to many)
 
 ## user feed (home page)
 #### tabs
