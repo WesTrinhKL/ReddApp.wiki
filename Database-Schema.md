@@ -53,6 +53,7 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
-*add later*
+| following (belongs to) | integer |  not null, FK|
+| follower | integer |  not null, FK|
 | createdAt| datetime| not null|
 | updatedAt| datetime| not null|
