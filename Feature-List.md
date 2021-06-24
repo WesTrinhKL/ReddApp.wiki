@@ -3,11 +3,9 @@
 ## Hosting on Heroku
 * application should be able to be deployed and serviceable through Heroku
 
-## Sign up
+## Sign up / Login / User Authentication 
 * users can sign up with a username and password 
 * usernames will have to be unique (validations to ensure this)
-
-## Login / User Authentication 
 * login using username and password through authentication service
 
 ## Authorization
