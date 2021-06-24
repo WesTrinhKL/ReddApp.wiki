@@ -21,11 +21,11 @@
   * limited authorization to certain features
 
 ## Posts 
-* logged in users can...
-  * create post
-  * read post 
-  * edit post?
-  * delete post
+* logged in users can create post
+* logged in and not logged in users can view post
+* logged in users can edit post
+* logged in users can delete post
+
 * all users can...
   * view other users post(s)
   * view global posts
