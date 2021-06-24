@@ -16,9 +16,9 @@
   * comment on post
   * view feed
   * follow a user
-
-## Demo User
-* feature to allow user to test website functionality without having to sign up
+* DEMO user
+  * feature to allow user to test website functionality without having to sign up
+  * limited authorization to certain features
 
 ## Posts 
 * logged in users can...
