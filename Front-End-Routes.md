@@ -1,4 +1,4 @@
-# user-facing routes
+# User-facing routes
 
 ## `/login`
  ### **Log in page**
