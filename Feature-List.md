@@ -4,21 +4,21 @@
 * Our application will be able to be deployed and will be serviceable through Heroku.
 
 ## Sign up / Login / User Authentication 
-* users will be able to sign up with a username and password.
-* usernames will have to be unique, meaning no one else can have the same username (validations to ensure this).
-* login using username and password through authentication service
+* Our application's users will be able to sign up with a username and password.
+* Usernames will be unique, meaning no one else can have the same username (validations are set in place to ensure this).
+* Users will login using their username and password through an authentication service.
 
 ## Authorization
-* features that are only available once the user logs in:
-  * edit profile
-  * make/update/delete post
-  * like a post
-  * comment on post
-  * view feed
-  * follow a user
+* Features that are only available once the user logs in:
+  * Editing their profile.
+  * Make, update and delete posts.
+  * Like a post.
+  * Comment on post
+  * View feed.
+  * Follow a user.
 * DEMO user
-  * feature to allow user to test website functionality without having to sign up
-  * limited authorization to certain features
+  * This feature to allow a new user to test the website functionality without having to sign up.
+  * The demo user will have limited authorization to certain features.
 
 ## Posts 
 * Logged in users
@@ -27,22 +27,19 @@
   * Can view posts and view users profile pages.
 * All users can
   * View other users post(s).
-  * View global posts..
+  * View global posts.
 
 ## Comments 
-* for posts comments, logged in users can...
-  * create comment
-  * read comment
-  * delete comment
-* all users can...
-  * view a post comments
+* Logged in users
+  * Can create, read, and delete comments.
+* All users can
+  * View a post's comment.
  
 ## Likes 
-* for liking a post, logged in users can...)
-  * create like on post
-  * unlike a post (delete)
-* all users can...
-  * view likes on a post
+* For liking a post, logged in users can do the following
+  * Create a like on a post.
+  * Unlike a post (delete).
+* All users can view likes on a post.
 
 ## Follow a user
 * logged in users can follow a user
