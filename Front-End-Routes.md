@@ -30,3 +30,9 @@
  This page displays the user's profile.
  * `GET /my-profile`
  * `POST /my-profile`
+
+## `/user/:id`
+ ### **User profile page**
+ This page displays the users profile page that matches the id.
+ * `GET /user/:id`
+ * `POST /user/:id`
