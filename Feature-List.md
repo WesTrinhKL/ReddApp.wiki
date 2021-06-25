@@ -1,11 +1,11 @@
 # Features MVP
 
 ## Hosting on Heroku
-* application should be able to be deployed and serviceable through Heroku
+* Our application will be able to be deployed and will be serviceable through Heroku.
 
 ## Sign up / Login / User Authentication 
-* users can sign up with a username and password 
-* usernames will have to be unique (validations to ensure this)
+* users will be able to sign up with a username and password.
+* usernames will have to be unique, meaning no one else can have the same username (validations to ensure this).
 * login using username and password through authentication service
 
 ## Authorization
@@ -21,14 +21,13 @@
   * limited authorization to certain features
 
 ## Posts 
-* logged in users can create post
-* logged in and not logged in users can view post
-* logged in users can edit post
-* logged in users can delete post
-
-* all users can...
-  * view other users post(s)
-  * view global posts
+* Logged in users
+  * Can create, edit and delete posts.
+* Users that are not logged in
+  * Can view posts and view users profile pages.
+* All users can
+  * View other users post(s).
+  * View global posts..
 
 ## Comments 
 * for posts comments, logged in users can...
