@@ -36,3 +36,21 @@
  This page displays the users profile page that matches the id.
  * `GET /user/:id`
  * `POST /user/:id`
+
+## `/posts/:id`
+ ### **Specific post page**
+ This page will only Show a specific post that matches the id.
+ * `GET /posts/:id`
+ * `POST /posts/:id`
+ * `DELETE /posts/:id`
+ * `PATCH /posts/:id`
+ * `PUT /posts/:id`
+## `posts/:id/comments`
+
+ ### **Post comment section**
+ This page will show all user comments related to that post.
+ * `GET /posts/:id/comments`
+ * `POSTS /posts/:id/comments`
+ * `DELETE /posts/:id/comments`
+ * `PATCH /posts/:id/comments`
+ * `PUT /posts/:id/comments`
