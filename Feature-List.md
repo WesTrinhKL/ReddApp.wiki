@@ -41,30 +41,30 @@
   * Unlike a post (delete).
 * All users can view likes on a post.
 
-## Follow a user
-* logged in users can follow a user
-* add relationship to user maybe through joins table (many to many)
+## Following a user
+* Logged in users can follow another user.
+* Add relationship to user through joins table (many to many).
 
 ## User feed (home page)
-* when logged in, user will be able to see:
-  * posts for people you follow (follow tab)
-  * all posts (main global feed tab)
+* When logged in, user will be able to see:
+  * All posts for people you follow (follow tab).
+  * All posts (main global feed tab).
 
 ## README
 * Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
+* How to start development environment.
+* Technologies used.
+* Link to live site.
+* Link to Wiki docs.
+* Discussion of two features that show off the team's technical abilities.
+* Discussion of both challenges faced and the way the team solved them.
+* Code snippets to highlight the best code.
 
 ## Bonus
-* display/edit profile
-  * logged users have the ability to make small changes(add social links, about me, etc.)
-* change visibility of post
-  * logged in users can who are allowed to see their posts (followers, public, private)
-* create a poll (in a post)
-  * logged in users can create a post with a poll feature to have others to vote
+* Display/edit profile
+  * Logged users have the ability to make small changes(add social links, about me, etc.).
+* Change visibility of post
+  * Logged in users can who are allowed to see their posts (followers, public, private).
+* Create a poll (in a post)
+  * Logged in users can create a post with a poll feature to have others to vote.
 
