@@ -10,7 +10,7 @@ The API routes features listed below will dynamically update the page to mimic f
 ## Comments
 * A user who is logged in can delete one of their own comments under post, removing it from the list of visible comments without causing a refresh/redirect.
   * The following are the endpoints that will be attributed to this feature:
-    * `DELETE /api/fauxcomments/:id`
+    * `DELETE /api/comments/:id`
 
 ## Follows
 * A user who is logged in can follow or unfollow a user and get a quick visible update to receive a visible confirmation on their UI without causing a refresh/redirect of the whole page
