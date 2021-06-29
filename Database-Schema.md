@@ -26,6 +26,7 @@
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
+| liked | boolean |  not null |
 | postId | integer |  not null, FK|
 | userId | integer |  not null, FK|
 | createdAt| datetime| not null|
