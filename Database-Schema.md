@@ -1,6 +1,6 @@
 # `DATABASE SCHEMA`
 ***
-## User
+## Users
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
@@ -10,7 +10,7 @@
 | updatedAt| datetime| not null|
 
 ***
-## Post
+## Posts
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
@@ -22,7 +22,7 @@
 *`userId `references `Users` table
 
 ***
-## Like
+## Likes
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
@@ -36,7 +36,7 @@
 * `postId`references `Posts` table
 
 ***
-## Comment
+## Comments
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
@@ -50,7 +50,7 @@
 * `postId`references `Posts` table
 
 ***
-## Follow
+## Follows
 | Column | Datatype | Details |
 | --- | ----------- | --------|
 | id | integer |  not null, PK|
